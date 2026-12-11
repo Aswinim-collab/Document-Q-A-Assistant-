@@ -1,0 +1,17 @@
+
+{
+  "test_cases": [
+    {
+      "question": "What is DBMS?",
+      "expected_answer": "A Database Management System (DBMS) is software used to create, store, organise, retrieve, update and manage data in a database.",
+      "expected_document": "sample.pdf",
+      "expected_pages": [1]
+    },
+    {
+  "question": "What is Biznexa?",
+  "expected_answer": "Biznexa is an eCommerce dataset collection plan.",
+  "expected_document": "Biznexa \u2013 Dataset Collection Plan.pdf",
+  "expected_pages": [1]
+}
+  ]
+}
